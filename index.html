@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>당신에게 새해 편지가 도착했어요</title>
+<meta name="description" content="봉투를 톡 눌러 열어보세요. 1월 1일 운세도 함께 들어 있어요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://hoya0328.github.io/newyear-2027/">
+<meta property="og:title" content="당신에게 새해 편지가 도착했어요">
+<meta property="og:description" content="봉투를 톡 눌러 열어보세요. 1월 1일 운세도 함께 들어 있어요.">
+<meta property="og:image" content="https://hoya0328.github.io/newyear-2027/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fff0b3">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--red:#d81f26;--hot:#ff4a4a;--pink:#ffc4d8;--pale:#ffe9f0;--butter:#fff0b3;--ink:#4a0a14;--spring:cubic-bezier(.34,1.56,.64,1);--u:min(100vw - 32px,60vh,560px)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;color-scheme:light;color:var(--ink);font:500 17px/1.7 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.01em;word-break:keep-all;overflow-x:clip;background:var(--butter)}
+main{min-height:100%;display:grid;place-items:center;padding:32px 16px;overflow:clip;background:radial-gradient(90% 60% at 50% 30%,#fffae6,transparent),var(--butter)}
+h1,h2,h3,p,dl,dd{margin:0}
+h1,h2,h3,.big,.btn{font-family:"Bagel Fat One","Pretendard Variable","Malgun Gothic",sans-serif;font-weight:400;letter-spacing:-.02em}
+h1:focus,h2:focus{outline:0}
+button,input,select{font:inherit;letter-spacing:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* 봉투 */
+#cover{text-align:center;width:var(--u)}
+.year{font-size:calc(var(--u)*.435);line-height:.8;color:#f0575a;white-space:nowrap;display:flex;justify-content:center}
+#open{display:block;width:100%;aspect-ratio:10/7;position:relative;margin:calc(var(--u)*-.05) 0 calc(var(--u)*.11);padding:0;border:0;background:none;cursor:pointer;perspective:1200px;rotate:-4deg;transition:rotate .4s var(--spring),scale .25s var(--spring)}
+#open:hover{rotate:-1deg}
+#open:active{scale:.97}
+#open:focus-visible{outline-offset:8px;border-radius:20px}
+#open>*{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.back{background:#e0688f;border-radius:8px 8px 20px 20px;box-shadow:0 28px 44px -16px #a8506a99,0 6px 12px #a8506a33}
+#open .slip{inset:5% 5% auto;width:90%;height:90%;background:linear-gradient(#fff,var(--pale));border-radius:12px;transition:transform .75s .5s var(--spring);display:grid;justify-items:center;padding-top:9%;font:calc(var(--u)*.072)/1.2 "Bagel Fat One","Malgun Gothic",sans-serif;color:var(--red)}
+.flap{transform-origin:top;transition:transform .5s .12s ease-in,z-index 0s .37s;z-index:2}
+.shade{transition:opacity .3s}
+#open .seal{inset:auto;left:50%;top:57%;width:35%;height:auto;margin:-17.5% 0 0 -17.5%;z-index:3;transition:transform .28s,opacity .28s;animation:squish 2.6s 1s infinite}
+.go .flap{transform:rotateX(180deg);z-index:-1}
+.go .shade{opacity:0}
+.go .slip{transform:translateY(-42%)}
+#open.go{rotate:0deg}
+#open.go .seal{animation:none;transform:scale(1.45) rotate(14deg);opacity:0}
+@keyframes squish{0%,70%,100%{transform:none}76%{transform:scale(1.09,.9)}83%{transform:scale(.94,1.08) translateY(-4%)}91%{transform:scale(1.03,.98)}}
+h1{color:var(--red);font-size:clamp(30px,8.4vw,44px);line-height:1.1}
+#cover p{margin-top:8px;font-size:18px}
+
+/* 편지지 */
+.sheet{position:relative;width:min(100%,540px);margin-top:62px;animation:up .6s var(--spring)}
+@keyframes up{from{transform:translateY(90px) scale(.86)}}
+.sheep{position:absolute;width:128px;top:-62px;right:22px;z-index:1;rotate:9deg;pointer-events:none}
+.paper{--r:11px;background:var(--pink);padding:clamp(34px,8vw,52px) clamp(28px,8vw,52px);-webkit-mask:linear-gradient(#000 0 0) center/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)) no-repeat,radial-gradient(farthest-side,#000 96%,#0000) 0 0/calc(2*var(--r)) calc(2*var(--r)) round;mask:linear-gradient(#000 0 0) center/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)) no-repeat,radial-gradient(farthest-side,#000 96%,#0000) 0 0/calc(2*var(--r)) calc(2*var(--r)) round}
+h2{font-size:clamp(36px,10vw,54px);line-height:1.08;color:var(--red)}
+#ask h2{padding-right:84px}
+#ask h2+p{margin:12px 0 26px}
+form{display:grid;gap:18px}
+label{display:block;font-weight:700}
+input[type=text],select{width:100%;height:56px;border:0;border-radius:18px;background:#fff;padding:0 18px;margin-top:6px;font-size:18px;font-weight:600}
+input::placeholder{color:#8d5a68;font-weight:500}
+select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M2 2l5 5 5-5' fill='none' stroke='%23d81f26' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 16px center no-repeat;padding-right:38px}
+select:disabled{opacity:.5}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}
+.no{position:relative;height:56px;cursor:pointer}
+.no input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.no span{display:grid;place-items:center;height:100%;padding:0 20px;border-radius:18px;background:#fff;transition:scale .3s var(--spring)}
+.no input:active+span{scale:.93}
+.no input:checked+span{background:var(--ink);color:#fff}
+.no input:focus-visible+span{outline:3px solid var(--ink);outline-offset:3px}
+.btn{width:100%;min-height:64px;border:0;border-radius:32px;color:#fff;font-size:24px;padding:8px 22px;cursor:pointer;background:radial-gradient(70% 34% at 50% 14%,#ffffff70,transparent),linear-gradient(#ec3236,#c9141c);box-shadow:inset 0 -7px 12px #8d0610aa,0 10px 18px -6px #a30d1799;transition:transform .35s var(--spring)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.95,.9)}
+#err{color:#a30d17;font-weight:700}
+#err:empty{display:none}
+
+/* 답장 */
+#to{padding-right:70px;margin-bottom:18px}
+#to b{display:block;font-weight:400;overflow-wrap:anywhere}
+#letter .paper>p+p{margin-top:12px}
+#letter .paper>.sign{margin-top:22px;text-align:right;font-size:22px;line-height:1.3;color:var(--red)}
+.luck{margin:34px calc(-1*clamp(28px,8vw,52px)) 0;background:#fff;padding:34px clamp(28px,8vw,52px)}
+.luck h3{font-size:20px}
+#head{font-size:clamp(38px,11vw,58px);line-height:1.06;margin:6px 0 16px;color:var(--red);text-wrap:balance}
+#all{font-size:18px}
+.luck dl{display:grid;gap:18px;margin-top:26px}
+.luck dt{font-weight:800;font-size:18px;color:var(--red)}
+.lucky{margin:0 calc(-1*clamp(28px,8vw,52px));padding:26px clamp(28px,8vw,52px);background:var(--pale);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+#ball{width:104px;height:104px;border-radius:50%;background:radial-gradient(38% 26% at 36% 22%,#fffffff0,#fff0),radial-gradient(circle at 40% 30%,#ffffff55,#fff0 55%),radial-gradient(circle at 50% 40%,#0000 45%,#00000045),var(--c);box-shadow:0 14px 16px -8px #4a0a1466}
+.lucky .big{font-size:25px;line-height:1.2;margin-bottom:6px;color:var(--red)}
+.lucky p:not(.big){line-height:1.5}
+.why{font-size:14px;line-height:1.6;margin:22px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="wool" cx=".38" cy=".28" r=".8"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#fff4f1"/><stop offset="1" stop-color="#eeb9c2"/></radialGradient>
+    <radialGradient id="skin" cx=".42" cy=".25" r=".85"><stop offset="0" stop-color="#ffe6d6"/><stop offset=".6" stop-color="#ffcdb6"/><stop offset="1" stop-color="#ef9b8a"/></radialGradient>
+    <radialGradient id="gold" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#fff3a8"/><stop offset=".5" stop-color="#ffcb3d"/><stop offset="1" stop-color="#e08a10"/></radialGradient>
+    <radialGradient id="wax" cx=".38" cy=".25" r=".9"><stop offset="0" stop-color="#ff7a70"/><stop offset=".45" stop-color="#ea2a30"/><stop offset="1" stop-color="#a90d18"/></radialGradient>
+    <linearGradient id="fl" x2="0" y2="1"><stop stop-color="#ffa9c6"/><stop offset="1" stop-color="#ffd3e2"/></linearGradient>
+    <linearGradient id="pk" x2="0" y2="1"><stop stop-color="#ffb1cb"/><stop offset="1" stop-color="#f98fb3"/></linearGradient>
+    <linearGradient id="pb" x2="0" y2="1"><stop stop-color="#ffcbdc"/><stop offset="1" stop-color="#ffa4c3"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <symbol id="sheep" viewBox="0 0 120 120">
+    <g fill="url(#wool)"><circle cx="30" cy="84" r="18"/><circle cx="90" cy="84" r="18"/><circle cx="60" cy="94" r="20"/><circle cx="20" cy="61" r="18"/><circle cx="100" cy="61" r="18"/><circle cx="60" cy="62" r="38"/><circle cx="33" cy="38" r="19"/><circle cx="87" cy="38" r="19"/><circle cx="60" cy="28" r="21"/></g>
+    <g fill="url(#skin)"><ellipse cx="29" cy="69" rx="11" ry="6.5" transform="rotate(-24 29 69)"/><ellipse cx="91" cy="69" rx="11" ry="6.5" transform="rotate(24 91 69)"/><path d="M36 60c0-19 48-19 48 0 0 23-8 38-24 38S36 83 36 60z"/></g>
+    <g fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"><path d="M37 49c-15-11-29 5-19 14 8 6 16-3 9-8"/><path d="M83 49c15-11 29 5 19 14-8 6-16-3-9-8"/></g>
+    <g fill="url(#wool)"><circle cx="46" cy="46" r="10"/><circle cx="74" cy="46" r="10"/><circle cx="60" cy="43" r="12"/></g>
+    <g fill="#3a0a12"><ellipse cx="49" cy="70" rx="4" ry="5"/><ellipse cx="71" cy="70" rx="4" ry="5"/></g>
+    <g fill="#fff"><circle cx="50.5" cy="68" r="1.6"/><circle cx="72.5" cy="68" r="1.6"/></g>
+    <g fill="#ff7d92" opacity=".65"><ellipse cx="43" cy="79" rx="5" ry="3.4"/><ellipse cx="77" cy="79" rx="5" ry="3.4"/></g>
+    <path d="M54 80q3 5 6 0q3 5 6 0" fill="none" stroke="#3a0a12" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+<main>
+  <section id="cover">
+    <div class="big year" aria-hidden="true">2027</div>
+    <button id="open" type="button" aria-label="편지 열기">
+      <span class="back"></span>
+      <span class="slip">새해 복 많이 받으세요</span>
+      <svg viewBox="0 0 400 280" aria-hidden="true"><path d="M0 14Q2 8 10 14L180 148q20 15 40 0L390 14q8-6 10 0V260q0 20-20 20H20q-20 0-20-20z" fill="url(#pk)"/><path d="M5 273L176 140q24-18 48 0L395 273q-6 7-15 7H20q-9 0-15-7z" fill="url(#pb)"/><path d="M5 273L176 140q24-18 48 0L395 273" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2"/><path class="shade" d="M14 16H386L222 166q-22 18-44 0z" fill="#b32454" opacity=".38" filter="url(#soft)"/></svg>
+      <svg class="flap" viewBox="0 0 400 280" aria-hidden="true"><path d="M6 0H394q6 0 6 8v8q0 6-8 13L224 162q-24 19-48 0L8 29Q0 22 0 16V8Q0 0 6 0z" fill="url(#fl)"/><path d="M6 27L176 161q24 19 48 0L394 27" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"/></svg>
+      <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="72" rx="50" ry="48" fill="#8d1038" opacity=".4" filter="url(#soft)"/><path d="M60 6c12-4 18 5 28 9s20 6 22 18-2 17-1 27 5 18-2 27-17 9-25 16-13 12-24 10-15-9-25-13-19-6-22-17 3-17 2-27-5-19 2-28 17-8 25-13 10-7 20-9z" fill="url(#wax)"/><circle cx="60" cy="60" r="41" fill="#c3141d"/><path d="M22 60a38 38 0 0 1 38-38" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round" transform="translate(-4 -5)"/><use href="#sheep" x="23" y="22" width="74" height="74"/></svg>
+    </button>
+    <h1 tabindex="-1">새해 편지가 왔어요</h1>
+    <p>봉투를 톡 눌러 열어보세요</p>
+  </section>
+
+  <section id="ask" class="sheet" hidden>
+    <svg class="sheep" viewBox="0 0 120 120" aria-hidden="true"><use href="#sheep"/></svg>
+    <div class="paper">
+      <h2 tabindex="-1">누가 받는 편지예요?</h2>
+      <p>새해 인사와 1월 1일 운세를 꺼내드릴게요.</p>
+      <form id="f" novalidate>
+        <div><label for="who">이름</label><input type="text" id="who" maxlength="12" autocomplete="off" placeholder="홍길동"></div>
+        <div><label for="birth">생년월일 (양력)</label><input type="text" id="birth" inputmode="numeric" maxlength="10" autocomplete="off" placeholder="19980315"></div>
+        <div><label for="hour">태어난 시간</label>
+          <div class="row"><select id="hour"><option value="">시간 고르기</option></select>
+          <label class="no"><input type="checkbox" id="nohour"><span>모름</span></label></div></div>
+        <p id="err" role="alert"></p>
+        <button class="btn">편지 읽기</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="letter" class="sheet" hidden>
+    <svg class="sheep" viewBox="0 0 120 120" aria-hidden="true"><use href="#sheep"/></svg>
+    <div class="paper">
+      <h2 id="to" tabindex="-1"><b id="name"></b> 새해 복 많이 받으세요!</h2>
+      <p>지난 한 해도 참 애 많이 쓰셨어요. 잘한 날도, 그냥 버틴 날도 다 고마운 날들이에요.</p>
+      <p>붉은 양의 해 2027년에는 밥은 늘 맛있고, 잠은 푹 오고, 웃을 일은 자주 생기길 바라요. 올해도 건강하게, 자주 봐요.</p>
+      <p class="big sign">당신의 새해를 응원하며</p>
+      <div class="luck">
+        <h3>1월 1일 운세</h3>
+        <p id="head" class="big"></p>
+        <p id="all"></p>
+        <dl>
+          <div><dt>사람</dt><dd id="people"></dd></div>
+          <div><dt>돈</dt><dd id="money"></dd></div>
+          <div id="timebox"><dt id="timelab"></dt><dd id="time"></dd></div>
+        </dl>
+      </div>
+      <div class="lucky"><div id="ball"></div><div><p class="big">행운의 <span id="l0"></span></p><p>먹을 것: <b id="l1"></b></p><p>할 일: <b id="l2"></b></p></div></div>
+      <p class="why" id="why"></p>
+      <button class="btn" id="again" type="button">다른 이름으로 보기</button>
+    </div>
+  </section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i);
+const STEM='갑을병정무기경신임계',BR='자축인묘진사오미신유술해';
+
+// 60갑자 번호. 1970-01-01이 신사일(17)
+const pillar=(y,m,d)=>(((Date.UTC(y,m-1,d)/864e5+17)%60)+60)%60;
+const pname=n=>STEM[n%10]+BR[n%12];
+console.assert(pname(pillar(2000,1,1))==='무오'&&pname(pillar(2027,1,1))==='경진','일주 계산 오류');
+
+// 내 일간과 그날 일간(경)의 관계 = 십성. [제목, 총운, 돈, 색, 음식, 행동]
+const LUCK=[
+['내 편이 생기는 날','마음 맞는 사람과 나란히 걷기 좋은 하루예요. 혼자 세운 계획도 말로 꺼내면 함께할 사람이 나타나요.','함께 쓰는 돈은 미리 나눠두면 서로 편해요.','흰색','만둣국','친구에게 전화'],
+['승부욕이 반짝이는 날','하고 싶은 마음이 크게 솟는 하루예요. 남과 견주지 말고 작년의 나와 겨루면 기분 좋게 이겨요.','분위기에 휩쓸린 결제만 조심하면 지갑이 든든해요.','은색','잡채','새 목표 적기'],
+['먹을 복이 터지는 날','느긋하게 즐길수록 운이 따라오는 하루예요. 맛있는 것을 나누는 자리에서 좋은 이야기가 나와요.','작은 재주가 용돈이 될 기회가 보여요. 아이디어를 적어두세요.','노란색','떡국 곱빼기','맛집 예약'],
+['말 한마디가 빛나는 날','재치와 표현력이 살아나는 하루예요. 미뤄둔 이야기를 꺼내기 좋지만, 농담은 한 박자 쉬고 던지세요.','사고 싶은 게 많아지는 날이에요. 장바구니에 하루만 재워두세요.','주황색','식혜','새해 인사 먼저'],
+['뜻밖의 행운이 스치는 날','몸을 움직일수록 재미있는 일이 생기는 하루예요. 평소와 다른 길로 가면 반가운 우연을 만나요.','생각지 못한 이득이 보여요. 들어온 만큼 기분 좋게 베풀어도 좋아요.','금색','갈비찜','동네 한 바퀴'],
+['차곡차곡 쌓이는 날','성실함이 그대로 보답받는 하루예요. 작은 정리 하나가 한 해의 흐름을 가볍게 만들어줘요.','새해 저금을 시작하기 딱 좋아요. 적은 금액이라도 오늘 첫 칸을 채우세요.','베이지','두부전','가계부 첫 줄'],
+['용기가 단단해지는 날','조금 어려운 일도 해낼 힘이 붙는 하루예요. 다 잘하려 하지 말고 제일 중요한 하나만 고르세요.','급한 결정은 내일로 미루는 편이 이득이에요.','빨간색','육개장','일찍 잠들기'],
+['반듯하게 인정받는 날','약속을 지키는 모습이 믿음을 얻는 하루예요. 어른이나 선배의 한마디에서 좋은 힌트를 얻어요.','계획한 대로만 쓰면 걱정 없는 날이에요.','남색','조기구이','안부 전하기'],
+['번뜩임이 찾아오는 날','혼자 있는 시간에 좋은 생각이 떠오르는 하루예요. 잠깐 휴대폰을 내려두면 답이 선명해져요.','배우는 데 쓰는 돈은 아깝지 않게 돌아와요.','보라색','호두과자','메모 남기기'],
+['사랑받는 날','가만히 있어도 챙겨주는 손길이 많은 하루예요. 사양하지 말고 고맙다고 받으면 복이 더 커져요.','선물이나 도움으로 채워지는 날이에요. 문서는 꼼꼼히 읽으세요.','초록색','따뜻한 집밥','고맙다고 말하기']];
+const HEX={흰색:'#f7f3ee',은색:'#b9c0c9',노란색:'#ffd22e',주황색:'#ff8a1f',금색:'#e2a72b',베이지:'#e3c9a0',빨간색:'#e3262c',남색:'#24377f',보라색:'#8a55c9',초록색:'#2fa35a'};
+// 오행 차이(생/극 방향) × 음양
+const star=stem=>((3-(stem>>1)+5)%5)*2+stem%2;
+
+// 지지와 진(辰)의 관계: 합 / 충 / 같은 진 / 같은 토 / 목 / 화·수
+const rel=b=>[0,8,9].includes(b)?0:b===10?1:b===4?2:[1,7].includes(b)?3:[2,3].includes(b)?4:5;
+const PEOPLE=['손발이 척척 맞는 사람을 만나요. 먼저 안부를 건네면 좋은 소식이 돌아와요.','생각이 다른 사람과 부딪히기 쉬워요. 한 번 더 들어주면 오히려 가까워져요.','나와 꼭 닮은 사람이 눈에 띄어요. 고집은 반만 부리면 즐거운 하루가 돼요.','오래 알고 지낸 사이가 편안한 힘이 돼요. 익숙한 얼굴들과 시간을 보내세요.','새로운 사람에게 마음이 열려요. 가벼운 인사가 긴 인연의 시작이 될 수 있어요.','따뜻한 말이 잘 통하는 날이에요. 고마웠던 일을 구체적으로 말해보세요.'];
+const TIME=['타고난 시간이 그날과 잘 어울려요. 저녁 무렵 기다리던 소식이 올 수 있어요.','마음이 급해지기 쉬운 날이니 10분 먼저 움직이세요. 여유가 행운을 데려와요.','집중력이 좋은 시간이 길어요. 새해 첫 다짐은 오전에 적어두세요.','천천히 할수록 결과가 좋아요. 오후에는 푹 쉬어도 괜찮아요.','아침 공기가 힘을 줘요. 해돋이나 짧은 산책으로 하루를 열어보세요.','밤으로 갈수록 기분이 맑아져요. 하루 끝에 좋아하는 노래를 들어보세요.'];
+
+// 한국 표준시 기준 시진(30분 보정)
+const hh=n=>String(n%24).padStart(2,'0');
+$('hour').insertAdjacentHTML('beforeend',[...BR].map((b,i)=>`<option value="${i}">${hh(23+i*2)}:30~${hh(25+i*2)}:29 (${b}시)</option>`).join(''));
+
+const show=id=>{for(const s of ['cover','ask','letter'])$(s).hidden=s!==id;scrollTo(0,0);$(id).querySelector('h1,h2').focus({preventScroll:true})};
+
+$('open').onclick=()=>{
+  if($('open').classList.contains('go'))return;
+  $('open').classList.add('go');
+  setTimeout(()=>show('ask'),matchMedia('(prefers-reduced-motion:reduce)').matches?0:1700);
+};
+$('birth').oninput=e=>{
+  if(e.inputType?.startsWith('delete'))return;
+  const v=e.target.value.replace(/\D/g,'').slice(0,8);
+  e.target.value=[v.slice(0,4),v.slice(4,6),v.slice(6)].filter(Boolean).join('.');
+};
+$('nohour').onchange=e=>{$('hour').disabled=e.target.checked};
+
+const fail=(id,msg)=>{$('err').textContent=msg;$(id).focus()};
+$('f').onsubmit=e=>{
+  e.preventDefault();
+  $('err').textContent='';
+  const who=$('who').value.trim(),n=$('birth').value.replace(/\D/g,'');
+  const y=+n.slice(0,4),m=+n.slice(4,6),d=+n.slice(6),dt=new Date(y,m-1,d);
+  if(!who)return fail('who','이름을 적어주세요.');
+  if(n.length!==8||y<1900||dt.getMonth()!==m-1||dt.getDate()!==d||dt>new Date())return fail('birth','생년월일 8자리를 확인해주세요. 예: 19980315');
+  const known=!$('nohour').checked;
+  if(known&&$('hour').value==='')return fail('hour','태어난 시간을 고르거나 모름을 눌러주세요.');
+  const p=pillar(y,m,d),L=LUCK[star(p%10)],h=+$('hour').value;
+  $('name').textContent=`${who} 님,`;
+  $('head').textContent=L[0];$('all').textContent=L[1];$('money').textContent=L[2];
+  $('people').textContent=PEOPLE[rel(p%12)];
+  $('timebox').hidden=!known;
+  if(known){$('timelab').textContent=`${BR[h]}시에 태어난 당신에게`;$('time').textContent=TIME[rel(h)]}
+  for(const i of [0,1,2])$('l'+i).textContent=L[3+i];
+  $('ball').style.setProperty('--c',HEX[L[3]]);
+  $('why').textContent=`태어난 날의 일주(${pname(p)})와 1월 1일의 일진(경진)을 견주어 풀었어요. 재미로 가볍게 봐주세요. 적은 정보는 이 화면에서만 쓰여요.`;
+  show('letter');
+};
+$('again').onclick=()=>{$('f').reset();$('hour').disabled=false;show('ask')};
+}
+</script>
+</body>
+</html>
